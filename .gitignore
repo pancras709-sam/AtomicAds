@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# SQLite cache
+data/*.sqlite3
+data/*.db
+
+# Generated outputs
+outputs/*
+
+# Temporary files
+*.tmp
+*.log
