@@ -18,7 +18,7 @@ python -m unittest discover -s tests
 
 ## Current verification baseline
 
-The latest complete suite run passed 179 tests. Targeted suites are also run while implementing isolated changes.
+The latest complete suite run, verified December 13, 2026, passed 187 tests with 0 failures and 0 errors. Targeted suites are also run while implementing isolated changes.
 
 ## Known limitations
 
