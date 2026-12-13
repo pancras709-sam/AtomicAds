@@ -14,9 +14,21 @@ venv/
 data/*.sqlite3
 data/*.db
 
+# Private campaign data
+data/match_log.csv
+data/miss_log.csv
+data/target_list.csv
+
+# Private evaluation data
+evaluation/benchmark_candidates.csv
+evaluation/results/candidate_scores.csv
+evaluation/results/benchmark_report.json
+
 # Generated outputs
 outputs/*
 
 # Temporary files
 *.tmp
 *.log
+
+evaluation/labeling_guide.md
